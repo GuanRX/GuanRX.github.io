@@ -9,6 +9,7 @@ Renxiang Guan is currently pursuing his Ph.D. degree at the School of Computer, 
 ## News
 <div class="news-scroll-box" markdown="1">
 
+- **[December, 2026]** Three papers have been accepted by **AAAI (CCF A)**.
 - **[August, 2026]** One paper has been accepted by **Advanced Science**.
 - **[August, 2026]** One paper has been accepted by **TPAMI (CCF A)**.
 - **[August, 2026]** One paper has been accepted by **TIP (CCF A) and TCSVT (CCF B)**.
