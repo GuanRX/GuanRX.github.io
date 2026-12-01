@@ -19,6 +19,7 @@
 - Reviewer for Engineering Applications of Artificial Intelligence (EAAI)
 - Reviewer for Neurocomputing
 - Reviewer for IEEE journal of selected topics in applied earth observations and remote sensing (JSTARS)
+- Reviewer for Ain Shams Engineering Journal (ASEJ)
 - Reviewer for Smart Agricultural Technology
 - Reviewer for Human-Computer Interaction
 - Reviewer for Neural Processing Letters (NPL)
