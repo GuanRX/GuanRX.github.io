@@ -43,22 +43,6 @@
 <div class="pub-row">
 
   <div class="col-sm-3 abbr" style="position: relative;padding-right: 15px;padding-left: 15px;">
-    <img src="assets/img/publications/TCBB.png" class="teaser img-fluid z-depth-1">
-    <abbr class="badge">TCBB</abbr>
-  </div>
-
-  <div class="col-sm-9" style="position: relative;padding-right: 15px;padding-left: 20px;">
-    <div class="title"><a href="https://ieeexplore.ieee.org/document/11267275">Single-Cell Multi-View Clustering via Community Detection With Unknown Number of Clusters</a></div>
-    <div class="author">Dayu Hu, <strong>Renxiang Guan</strong>, Zhibin Dong, Ke Liang, Jun Wang, Siwei Wang, Xinwang Liu</div>
-    <div class="periodical"><em>IEEE Transactions on Computational Biology and Bioinformatics<strong>(TCBB, CCF B)</strong>, 2025.</em></div>
-  </div>
-</div>
-</li>
-
-<li>
-<div class="pub-row">
-
-  <div class="col-sm-3 abbr" style="position: relative;padding-right: 15px;padding-left: 15px;">
     <img src="assets/img/publications/SEC-LSRM.png" class="teaser img-fluid z-depth-1">
     <abbr class="badge">TKDE</abbr>
   </div>
@@ -67,6 +51,22 @@
     <div class="title"><a href="https://ieeexplore.ieee.org/document/11037321">Sampling Enhanced Contrastive Multi-View Remote Sensing Data Clustering with Long-Short Range Information Mining</a></div>
     <div class="author"><strong>Renxiang Guan</strong>, Tianrui Liu, Wenxuan Tu, Chang Tang, Wenhan Luo, Xinwang Liu</div>
     <div class="periodical"><em>IEEE Transactions on Knowledge and Data Engineering <strong>(TKDE, CCF A)</strong>, 2025.</em></div>
+  </div>
+</div>
+</li>
+
+<li>
+<div class="pub-row">
+
+  <div class="col-sm-3 abbr" style="position: relative;padding-right: 15px;padding-left: 15px;">
+    <img src="assets/img/publications/TMM.png" class="teaser img-fluid z-depth-1">
+    <abbr class="badge">TMM</abbr>
+  </div>
+
+  <div class="col-sm-9" style="position: relative;padding-right: 15px;padding-left: 20px;">
+    <div class="title"><a href="https://ieeexplore.ieee.org/document/11202623">Prototype-Driven Multi-View Attribute-Missing Graph Clustering</a></div>
+    <div class="author"><strong>Renxiang Guan</strong>, Wenxuan Tu, Dayu Hu, Weixuan Liang, Ke Liang, Yaowen Hu, Yue Liu and Xinwang Liu</div>
+    <div class="periodical"><em>IEEE Transactions on Multimedia<strong>(TMM, CCF A)</strong>, 2025.</em></div>
   </div>
 </div>
 </li>
