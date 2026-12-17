@@ -9,6 +9,7 @@ Renxiang Guan is currently pursuing his Ph.D. degree at the School of Computer, 
 ## News
 <div class="news-scroll-box" markdown="1">
 
+- **[December, 2026]** I was awarded a grant under the **Program for Young Students in Basic Research by the NSFC （国家自然科学基金青年学生基础研究项目（博士生专项））**.
 - **[December, 2026]** Two papers have been accepted by **ICLR (CCF A)**.
 - **[December, 2026]** Three papers have been accepted by **AAAI (CCF A)**.
 - **[August, 2026]** One paper has been accepted by **Advanced Science**.
